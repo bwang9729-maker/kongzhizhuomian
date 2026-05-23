@@ -1,0 +1,27 @@
+# Python 內嵌環境
+python312/
+
+# npm 依賴
+node_modules/
+
+# Claude Code 設定與歷史
+.claude/
+
+# ClawHub 插件鎖定
+.clawhub/
+
+# Python 快取
+__pycache__/
+*.pyc
+*.pyo
+
+# 大型壓縮檔
+*.zip
+*.tar.gz
+
+# 備份檔案
+*.bak
+
+# 系統檔案
+Thumbs.db
+Desktop.ini
